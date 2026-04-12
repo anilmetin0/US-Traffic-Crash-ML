@@ -40,11 +40,11 @@ scipy==1.16.0
 
 # Additional utilities
 networkx==3.5
-pillow==11.3.0
+pillow==12.1.1
 pyparsing==3.2.3
 python-dateutil==2.9.0.post0
 pytz==2025.2
-requests==2.32.4
+requests==2.33.0
 six==1.17.0
 threadpoolctl==3.6.0
 typing-extensions==4.14.1
