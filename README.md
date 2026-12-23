@@ -3,7 +3,6 @@
 ![Python](https://img.shields.io/badge/Python-3.13.5-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.47.0-red)
 ![ML](https://img.shields.io/badge/ML-XGBoost-green)
-![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit%20App-orange?logo=streamlit&logoColor=white)](https://us-traffic-crash-ml.streamlit.app/)
 
 ## 📊 Project Overview
@@ -90,7 +89,7 @@ Selected for Production: XGBoost Regressor (99.57% R²)
 
 ### 📊 Current Model Performance 
 > **Final model evaluation completed on test set with 18,068 samples**
-> **XGBoost models optimized and evaluated - Production ready**
+> **XGBoost models optimized and evaluated**
 
 ### 🎯 Final Test Set Results
 ```python
